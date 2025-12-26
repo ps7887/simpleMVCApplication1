@@ -1,0 +1,37 @@
+﻿@model simpleMVCApplication1.ViewModel.EmployeeViewModel
+
+@{
+    ViewBag.Title = "Index";
+
+    var personalDetails = Model.PersonalDetails;
+    var departmentDetails = Model.DepartmentDetails;
+    var eductionalDetails = Model.EductionalDetails;
+}
+
+<h2>Index</h2>
+
+<div>
+    <h4>EmployeeViewModel</h4>
+    <hr />
+    <dl class="dl-horizontal">
+    </dl>
+    <div>
+        <h4>Employee Personal Details</h4>
+        <lable> Emp Id :@personalDetails.Id </lable>
+        <lable>  Emp Name :@personalDetails.Name </lable>
+        </div>
+    <div>
+        <h4> DepartmentDetails </h4>
+        <lable> Dep Id :@departmentDetails.Id </lable>
+        <lable> Dep Name :@departmentDetails.Name </lable>
+        </div>
+    <div>
+        <h4>EductionalDetails</h4>
+        <lable>Edu Id :@eductionalDetails.Id </lable>
+        <lable>Edu PassingYear :@eductionalDetails.PassingYear  </lable>
+    </div>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
